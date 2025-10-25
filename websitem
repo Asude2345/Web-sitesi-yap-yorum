@@ -1,0 +1,102 @@
+#HTML
+<!DOCTYPE html>
+<html>
+<link rel="stylesheet" href="style.css">
+<head>
+    <meta charset="UTF-8">
+    <title>Teknoloji Bağımlılığı Nedir?</title>
+<body>
+    <h1> Teknoloji Bağımlılığı Nedir,Zararları Nedir,Faydaları Nedir? </h1>
+    <p> Teknoloji bağımlılığı nedir?Teknoloji bağımlılığı insanların internet        sayesinde teknolojik cihazların 
+        kontrolsüz şekilde kullanılmasından dolayı insanların elinden bırakamadığı vazgeçemediği bir bağımlılıktır ve bu bağımlılık
+        insanlara arka plandan veya derininden insanlara çokça zarar vermektedir.
+    </p>
+    <p> Teknoloji bağımlılığının zararları nedir?Teknoloji bağımlılığı insanlara hem fiziksel hemde psikolojik
+        zararlar verir.Bunlar fiziksel olarak sırt ve boyun ağrılarına yol açabilir.Uykusuzluğa neden olabilir.
+        Göz bozukluğuna neden olabilmektedir.Psikolojik olarak ise çocuklar küçük yaş izleyicileri yaşına uygun olmayan videolar izleye bilir bu neden ile psikolojisi
+        bozulabilir velilerinin kontrolü altında olması bu yüzden çok önemlidir. 
+    </p>
+    <p> Teknolojinin Faydaları nedir?İnsanlar neredeyse herşeyi kolaylıkla yapabilirler dünyanın bir ucundan diğer ucuna kadar ulaşabilirler,
+        uzakken evdeki eşyalarını kontrol edebilirler,hatta sosyal medya için içerik üretip tüm dünyanın görmesini sağlaya bilirler ve bunlar sadece 
+        cep telefonlarının ekranlarına bir kere tıklamaları ile olabilir.Fakat teknolojinin faydalı olabilmesi için insanların bu konuda bilinçli olmaları gerekir.
+    </p>
+
+    <h2>Teknoloji Bağımlılığı Nasıl Oluşur ?</h2>
+             <ul>
+                   <li>Teknolojik cihazların çocuklarda ve yetişkinlerde farkına varılmadan uzun süre kullanılması sonucunda bağımlılık ortaya çıkar.</li>
+                   <li>sosyal medya da gezinmek veya mesajlaşmak veya oyun oynamak insanlara çok güzel gelmeye başlar ve kontrolsüz ,disiplinsiz kullanım sonucu 
+                      insan veya çocukğun sağlığına çokça zarar vermektedir.Bir süre sonra insanlar ve çocuklar bağımlı hale gelirler ve ellerinde telefon,tabletleri düşüremezler.
+                   </li>
+             </ul>
+             
+            <img src="istediğin fotoğraf" class="resim">
+            <img src="istediğiniz bir fotoğraf ikinci" alt="Benim Fotoğrafım" class="resim1">
+            <h2>Sizler ister çocuk ister yetişkin olun yine de bilinçli olun.Teknolojiden korkmayın o sizi yöneteceğine siz onu yönetin ~ Sevgilerle Hazırlayan Asude :)</h2>
+
+             <div id="ww_8950e485ac9b6" v='1.3' loc='id' a='{"t":"horizontal","lang":"tr","sl_lpl":1,"ids":[],"font":"Arial","sl_ics":"one_a","sl_sot":"celsius","cl_bkg":"image","cl_font":"#FFFFFF","cl_cloud":"#FFFFFF","cl_persp":"#81D4FA","cl_sun":"#FFC107","cl_moon":"#FFC107","cl_thund":"#FF5722"}'>Daha fazla hava durumu tahmini: <a href="https://oneweather.org/tr/ankara/15_days/" id="ww_8950e485ac9b6_u" target="_blank">15 günlük hava durumu Ankara</a></div><script async src="https://app3.weatherwidget.org/js/?id=ww_8950e485ac9b6"></script>
+</body>
+</html>
+
+STYLE.CSS
+
+
+
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; /* Yazı tipi ailesi */
+    font-size: 24px; /* <p></p> etiketindeki ana yazının boyutu */
+    background-color: #d5c6ac; /* Web sayfasının arka plan rengi */
+    color: #493e2a; /* Metin rengi */
+    text-align: center;   /* Body içindeki tüm yazıları ortalar */
+}
+
+h1 {
+    color: #5d5039; /* Başlık rengi */
+    font-size: 30px; /* Başlık yazı tipi boyutu */
+    font-family: 'Courier New', Courier, monospace; /* Başlıkta kullanılan yazı tipi ailesi */
+    text-align: center;   /* Yazıyı yatayda ortalar */
+}
+.resim {
+    width: 800px;   /* genişlik */
+    height: 500px;  /* yükseklik */
+}
+
+.resim1 {
+    width: 500px;   /* genişlik */
+    height: 500px;  /* yükseklik */
+}
+
+@keyframes color-change {
+    0% {
+      color: rgb(159, 164, 118);
+    }
+  
+    25% {
+      color: rgb(126, 168, 168);
+    }
+  
+    50% {
+      color: rgb(188, 140, 101);
+    }
+
+    75% {
+      color: rgb(126, 168, 168);
+    }
+  
+
+    100% {
+      color: rgb(126, 168, 168);
+    }
+  
+}
+
+h1 {
+    animation: color-change 3s infinite;
+}
+
+
+h2:hover { animation: color-change 3s infinite; }
+
+
+
+
+
